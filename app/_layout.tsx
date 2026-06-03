@@ -1,4 +1,4 @@
-import { Stack } from 'expo-router';
+import { Stack } from "expo-router";
 
 export default function RootLayout() {
   return (
@@ -6,7 +6,6 @@ export default function RootLayout() {
       <Stack.Screen name="index" />
       <Stack.Screen name="otp" />
       <Stack.Screen name="reset" />
-      <Stack.Screen name="new-password" />
       <Stack.Screen name="scanner" />
     </Stack>
   );
